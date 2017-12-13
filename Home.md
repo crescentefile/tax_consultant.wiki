@@ -1,0 +1,14 @@
+# What is Tax Consultant ?
+[Tax Consultant](https://www.crescenttaxfiling.com/) is also known as tax advisers, are skilled in tax law. They fathom the regulation regarding the individual and business taxes and counsel the client, how to prepare the tax for federal and state tax regulatory. 
+Responsibilities and Duties of Tax Consultant:
+Tax advisers will provide the information about financial and tax related to their clients. They meet with their clients over the phone or Online website to analysis the tax preparation and refunds. They instruct their clients about tax services. They will prepare the complete the tax return and guide the clients to locate the right credits, adjustments, and deductions. Advisers have up to date on the latest tax information about the federal and state tax. 
+Tax Advisers Work Environments:
+Tax counselor might be self-employed or work for any other tax agency. They might travel to the location of the clients, conferences, and classes. They work on weekends, holidays might require attends conferences or meet with new clients.
+Education Required to Tax Consultant:
+The Consultant or adviser needs the bachelor’s degree in economics, business, finance or attorney. If adviser prepares the tax returns, he or she registered with Tax Return Preparer with IRS organization. They should be eligible for Tax Return Preparer Competency Test. The Consultants also required the certificate from Financial Planner Board of Standards. While passing the Test incompetency in financial advising, and help to clients.
+Additional Qualities For Tax counselor:
+Tax Adviser has excellent communication skills. They should deal with their clients and tax professional on daily basis. The consultant has math and analytical skills are required for the job. Since this industry is highly competitive.
+In United State, the Paid tax prepare are not licensed by regulatory body IRS of United State Department of the Treasury. The IRS will penalize for failure to disclose the prepare on the return, for failure to give tax returns by the taxpayer.  The Tax Consultant will assist the accurate tax estimate returns. So, consult the tax consultant to file your taxes and be safe in penalty by IRS for filling wrong tax returns. To Find [Tax Preparation Service Crescent City](https://www.crescenttaxfiling.com/)
+The conclusion the tax advisor or consultant were trained or skilled in Tax law. Many of the countries require tax adviser to check the balance sheets of Individual and Business to maximize their tax. Search on the search engine to find the right tax consultant to avoid the penalties by IRS organization. Most the taxpayer was claimed their tax by software at their own risk. Once filing the tax online just take an advice to claim your returns and deduction of the taxes. 
+
+
